@@ -1,3 +1,5 @@
+# Welcome to the Qubes-Community Wiki
+
 test ivan
 
 OK, but is there a difference (apart that you loose versioning and history)? does not seem that there is apart the PR after the edit.
