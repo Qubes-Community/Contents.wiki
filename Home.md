@@ -12,4 +12,6 @@ Anyway, it does not change the fact that there is not really any change with a g
 
 Personally I prefer the functionality provided by git (fetch, pr, branch, etc...). And github makes it very easy...
 
-Delete my commits once you've seen @ivan
+Delete my commits once you've seen @ivan ... @taradidles
+it does not seem to pick up names
+Does it pick up issues #1
