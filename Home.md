@@ -11,3 +11,5 @@ Ok so you can see the page history and the diff between 2 pages, but you can't h
 Anyway, it does not change the fact that there is not really any change with a git page, apart the PR. The problem is that right now the Protected PR is possible too restrictive. We shall see.
 
 Personally I prefer the functionality provided by git (fetch, pr, branch, etc...). And github makes it very easy...
+
+Delete my commits once you've seen @ivan
